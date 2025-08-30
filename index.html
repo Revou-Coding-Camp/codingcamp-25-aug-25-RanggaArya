@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinergi Teknologi | Portofolio Kreatif</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50%25' y='50%25' font-size='80' text-anchor='middle' dominant-baseline='central'%3E✨%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <img src="https://lh3.googleusercontent.com/a/ACg8ocLrzh7I5KnDSEF9o-AAWGOsgoy7x7ScrOYJT2HaUNV7XtISIPI=s192-c" alt="Sinergi Logo">
+                <span class="logo-text">RA's Tekno</span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#profile">Our Profile</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#message-us">Message Us</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container">
+                <h1 id="welcomeMessage">Hi, Welcome To Website</h1>
+                <p>Bersama kami, wujudkan ide kreatif Anda menjadi kenyataan digital yang luar biasa.</p>
+                <a href="#profile" class="btn-primary">Pelajari Lebih Lanjut</a>
+            </div>
+        </section>
+
+        <section id="profile" class="profile-section">
+            <div class="container">
+                <h2>Our Profile</h2>
+                <div class="profile-content">
+                    <div class="banner">
+                        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=2670&auto=format&fit=crop" alt="Company Banner">
+                    </div>
+                    <div class="about-us card">
+                        <h3>Tentang Kami</h3>
+                        <p>Kami adalah tim profesional yang berdedikasi untuk memberikan solusi teknologi terbaik, mulai dari pengembangan web, aplikasi mobile, hingga desain UI/UX. Dengan pengalaman bertahun-tahun, kami bertekad untuk menjadi pelopor di industri ini. Komitmen kami adalah kualitas, kepuasan pelanggan, dan inovasi berkelanjutan.</p>
+                    </div>
+                    <div class="vision-mission card">
+                        <h3>Visi & Misi</h3>
+                        <h4>Visi:</h4>
+                        <p>Menjadi perusahaan teknologi terkemuka yang diakui secara global dalam menciptakan solusi digital yang transformatif dan berkelanjutan.</p>
+                        <h4>Misi:</h4>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i>Mengembangkan produk dan layanan inovatif yang memenuhi kebutuhan pasar.</li>
+                            <li><i class="fas fa-check-circle"></i>Membangun tim ahli yang bersemangat dan berbudaya kolaboratif.</li>
+                            <li><i class="fas fa-check-circle"></i>Memberikan nilai tambah maksimal kepada pelanggan dan pemangku kepentingan.</li>
+                            <li><i class="fas fa-check-circle"></i>Mendorong pertumbuhan yang etis dan bertanggung jawab sosial.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2>Our Headquarters</h2>
+                <div class="headquarters-grid">
+                    <div class="hq-item">
+                        <div class="hq-circle">
+                            <img src="https://tempatwisataseru.com/wp-content/uploads/2016/04/Icon-Ibukota-Jakarta.jpg" alt="Jakarta">
+                        </div>
+                        <p>Jakarta</p>
+                    </div>
+                    <div class="hq-item">
+                        <div class="hq-circle">
+                            <img src="https://kilasbandungnews.com/wp-content/uploads/2018/07/Gedung-sate_1.jpg" alt="Bandung">
+                        </div>
+                        <p>Bandung</p>
+                    </div>
+                    <div class="hq-item">
+                        <div class="hq-circle">
+                            <img src="https://lh5.googleusercontent.com/azYTXdkNPGFK_ut19sB0of76lDa7ZFSzvAxVdedketU6HPH_Go27ChYyYwyjw5a4LVSni8uB5SeV06zHYdc9yMMxqAwxMIILu3vG-geLrfAQMcNJ6N1PMd-llcYA-iVizSoKzAYSIXtz" alt="Surabaya">
+                        </div>
+                        <p>Surabaya</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <hr class="divider">
+
+        <section id="message-us" class="contact-section">
+            <div class="container">
+                <h2>Message Us</h2>
+                <div class="message-us-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="nama">Nama:</label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan Nama Lengkap">
+                            <small class="error-message" id="namaError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="tanggalLahir">Tanggal Lahir:</label>
+                            <input type="date" id="tanggalLahir" name="tanggalLahir">
+                            <small class="error-message" id="tanggalLahirError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Jenis Kelamin:</label>
+                            <div class="radio-group">
+                                <input type="radio" id="lakiLaki" name="jenisKelamin" value="Laki-Laki">
+                                <label for="lakiLaki">Laki-Laki</label>
+                                <input type="radio" id="perempuan" name="jenisKelamin" value="Perempuan">
+                                <label for="perempuan">Perempuan</label>
+                            </div>
+                            <small class="error-message" id="jenisKelaminError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan">Pesan:</label>
+                            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis Pesan Anda"></textarea>
+                            <small class="error-message" id="pesanError"></small>
+                        </div>
+                        <button type="submit" class="btn-primary">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div class="form-output-card card">
+                        <h3>Informasi Anda:</h3>
+                        <p>Current time: <span id="currentTimeOutput"></span></p>
+                        <p>Nama: <span id="outputNama"></span></p>
+                        <p>Tanggal Lahir: <span id="outputTanggalLahir"></span></p>
+                        <p>Jenis Kelamin: <span id="outputJenisKelamin"></span></p>
+                        <p>Pesan: <span id="outputPesan"></span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Created by Rangga Arya Pradana &copy; 2025 |</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
